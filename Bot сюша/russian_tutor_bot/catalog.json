@@ -1,0 +1,18 @@
+{
+  "syntax": {
+    "title": "Орфография",
+    "lessons": [
+      {"id": "lesson_1", "title": "Урок 1. Приставки ПОЛ-/ПОЛУ-"},
+      {"id": "lesson_2", "title": "Урок 2. И/Ы после приставок"},
+      {"id": "lesson_3", "title": "Урок 3. Корни Ч1"}
+    ]
+  },
+  "orthography": {
+    "title": "Синтаксис",
+    "lessons": []
+  },
+  "punctuation": {
+    "title": "Пунктуация",
+    "lessons": []
+  }
+}
